@@ -78,7 +78,7 @@ employeeFormEle.addEventListener("submit", async (e) => {
     }
 
     alert("Employee updated successfully ✅");
-    window.location.href = "./AllEmployees.html";
+    window.location.href = "AllEmployees.html";
   } catch (err) {
     console.log(err);
     alert("Unable to update ❌");
